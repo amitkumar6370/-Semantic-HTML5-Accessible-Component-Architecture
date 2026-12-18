@@ -1,0 +1,2 @@
+issue_id,page_or_component,wcag_reference,evidence,severity,user_impact,recommended_fix,owner,status
+WEB-001,W3C homepage image element,1.1.1,"Lighthouse audit reported an img element without an alt attribute; inspect the specific image and add suitable alternative text, or empty alt for decorative images.",Moderate,"Screen-reader users may not receive the image's information.",Add meaningful alt text for informative images; use alt="" for decorative images.,Frontend,Confirmed

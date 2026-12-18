@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Manage users in the accessible dashboard demo">
+  <title>Users | Accessible Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Accessible Dashboard home">AccessDash</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+    <nav id="primary-navigation" class="top-nav" aria-label="Primary navigation">
+      <a href="index.html">Overview</a>
+      <a href="users.html" aria-current="page">Users</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="Dashboard sidebar">
+      <h2>Workspace</h2>
+      <nav aria-label="Workspace navigation">
+        <a href="index.html">Overview</a>
+        <a href="users.html" aria-current="page">Manage users</a>
+      </nav>
+      <p class="sidebar-note">Demo dashboard for the RabTech Task 3 assignment.</p>
+    </aside>
+
+    <main id="main-content" class="main-content">
+      <div class="page-heading">
+        <div>
+          <p class="eyebrow">WORKSPACE</p>
+          <h1>Manage users</h1>
+          <p class="muted">Review sample users and add a new record.</p>
+        </div>
+      </div>
+
+      <section aria-labelledby="users-heading">
+        <h2 id="users-heading">User directory</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>Sample user directory</caption>
+            <thead><tr><th scope="col">Name</th><th scope="col">Email</th><th scope="col">Role</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Aarav Sharma</th><td>aarav@example.com</td><td>Administrator</td></tr>
+              <tr><th scope="row">Diya Das</th><td>diya@example.com</td><td>Editor</td></tr>
+              <tr><th scope="row">Rohan Patel</th><td>rohan@example.com</td><td>Viewer</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section aria-labelledby="add-user-heading">
+        <h2 id="add-user-heading">Add a user</h2>
+        <form id="user-form">
+          <fieldset>
+            <legend>User details</legend>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="full-name">Full name <span aria-hidden="true">*</span></label>
+                <input id="full-name" name="fullName" type="text" autocomplete="name" required minlength="2" aria-describedby="name-help">
+                <small id="name-help">Enter at least 2 characters.</small>
+              </div>
+              <div class="form-field">
+                <label for="email">Email address <span aria-hidden="true">*</span></label>
+                <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-help">
+                <small id="email-help">Use a valid email address.</small>
+              </div>
+              <div class="form-field">
+                <label for="role">Role</label>
+                <select id="role" name="role">
+                  <option value="Viewer">Viewer</option>
+                  <option value="Editor">Editor</option>
+                  <option value="Administrator">Administrator</option>
+                </select>
+              </div>
+            </div>
+          </fieldset>
+          <button class="button" type="submit">Add user</button>
+          <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+  </div>
+  <footer class="footer"><p>Accessible Dashboard demo · RabTech Task 3</p></footer>
+</body>
+</html>
